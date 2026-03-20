@@ -1,0 +1,175 @@
+<div style="font-family: Arial, sans-serif; max-width:1200px; margin:auto;">
+
+<h1 style="text-align:center; color:#C62828;">Fichas de repaso teórico</h1>
+<p style="text-align:center; color:#1F2A56; margin-bottom:30px;">
+Temporizador 555 – Electrónica
+</p>
+
+<style>
+.cards {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:20px;
+  perspective:1000px;
+}
+.card {
+  height:190px;
+  cursor:pointer;
+}
+.inner {
+  position:relative;
+  width:100%;
+  height:100%;
+  transition:transform .7s;
+  transform-style:preserve-3d;
+  border-radius:14px;
+}
+.card.flipped .inner {
+  transform:rotateY(180deg);
+}
+.front, .back {
+  position:absolute;
+  width:100%;
+  height:100%;
+  backface-visibility:hidden;
+  border-radius:14px;
+  padding:20px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+.front {
+  background:linear-gradient(135deg,#1F2A56,#2E3E7A);
+  color:white;
+  font-weight:bold;
+}
+.back {
+  background:#F4F6F8;
+  color:#1F2A56;
+  transform:rotateY(180deg);
+  border:4px solid #C62828;
+}
+.hint {
+  position:absolute;
+  bottom:10px;
+  right:15px;
+  font-size:11px;
+  color:#DDD;
+}
+</style>
+
+<div class="cards">
+
+<!-- 1 -->
+<div class="card" onclick="this.classList.toggle('flipped')"><div class="inner">
+<div class="front">¿Rango de voltaje de alimentación del 555?<div class="hint">Clic para voltear</div></div>
+<div class="back">Entre +5 y +18 V.</div></div></div>
+
+<!-- 2 -->
+<div class="card" onclick="this.classList.toggle('flipped')"><div class="inner">
+<div class="front">Bloques funcionales del temporizador 555<div class="hint">Clic para voltear</div></div>
+<div class="back">Dos comparadores, un flip‑flop y una etapa de salida.</div></div></div>
+
+<!-- 3 -->
+<div class="card" onclick="this.classList.toggle('flipped')"><div class="inner">
+<div class="front">Valor de las resistencias internas<div class="hint">Clic para voltear</div></div>
+<div class="back">5 kΩ cada una.</div></div></div>
+
+<!-- 4 -->
+<div class="card" onclick="this.classList.toggle('flipped')"><div class="inner">
+<div class="front">¿Qué terminal es la salida?<div class="hint">Clic para voltear</div></div>
+<div class="back">Terminal 3.</div></div></div>
+
+<!-- 5 -->
+<div class="card" onclick="this.classList.toggle('flipped')"><div class="inner">
+<div class="front">Umbrales de comparación<div class="hint">Clic para voltear</div></div>
+<div class="back">V<sub>LT</sub>=V<sub>CC</sub>/3<br>V<sub>UT</sub>=2V<sub>CC</sub>/3</div></div></div>
+
+<!-- 6 -->
+<div class="card" onclick="this.classList.toggle('flipped')"><div class="inner">
+<div class="front">Terminal 4 del 555<div class="hint">Clic para voltear</div></div>
+<div class="back">Reinicio (Reset).</div></div></div>
+
+<!-- 7 -->
+<div class="card" onclick="this.classList.toggle('flipped')"><div class="inner">
+<div class="front">¿Qué ocurre si el pin 4 baja de 0.4 V?<div class="hint">Clic para voltear</div></div>
+<div class="back">La salida se mantiene en nivel bajo.</div></div></div>
+
+<!-- 8 -->
+<div class="card" onclick="this.classList.toggle('flipped')"><div class="inner">
+<div class="front">Función del pin 7 (Descarga)<div class="hint">Clic para voltear</div></div>
+<div class="back">Descargar el capacitor cuando la salida está en bajo.</div></div></div>
+
+<!-- 9 -->
+<div class="card" onclick="this.classList.toggle('flipped')"><div class="inner">
+<div class="front">Concepto: modo astable<div class="hint">Clic para voltear</div></div>
+<div class="back">Oscilación libre continua entre alto y bajo.</div></div></div>
+
+<!-- 10 -->
+<div class="card" onclick="this.classList.toggle('flipped')"><div class="inner">
+<div class="front">Pulso requerido en modo monoestable<div class="hint">Clic para voltear</div></div>
+<div class="back">Pulso de disparo negativo.</div></div></div>
+
+<!-- 11 -->
+<div class="card" onclick="this.classList.toggle('flipped')"><div class="inner">
+<div class="front">t<sub>alto</sub> en modo astable<div class="hint">Clic para voltear</div></div>
+<div class="back">0.695 (R<sub>A</sub> + R<sub>B</sub>) C</div></div></div>
+
+<!-- 12 -->
+<div class="card" onclick="this.classList.toggle('flipped')"><div class="inner">
+<div class="front">t<sub>bajo</sub> en modo astable<div class="hint">Clic para voltear</div></div>
+<div class="back">0.695 R<sub>B</sub> C</div></div></div>
+
+<!-- 13 -->
+<div class="card" onclick="this.classList.toggle('flipped')"><div class="inner">
+<div class="front">Frecuencia en modo astable<div class="hint">Clic para voltear</div></div>
+<div class="back">f = 1.44 / ((R<sub>A</sub> + 2R<sub>B</sub>) C)</div></div></div>
+
+<!-- 14 -->
+<div class="card" onclick="this.classList.toggle('flipped')"><div class="inner">
+<div class="front">Relación del ciclo de trabajo<div class="hint">Clic para voltear</div></div>
+<div class="back">D = t<sub>bajo</sub> / T</div></div></div>
+
+<!-- 15 -->
+<div class="card" onclick="this.classList.toggle('flipped')"><div class="inner">
+<div class="front">Elemento para ciclo 50%<div class="hint">Clic para voltear</div></div>
+<div class="back">Diodo en paralelo con R<sub>B</sub>.</div></div></div>
+
+<!-- 16 -->
+<div class="card" onclick="this.classList.toggle('flipped')"><div class="inner">
+<div class="front">Pulso en modo monoestable<div class="hint">Clic para voltear</div></div>
+<div class="back">t<sub>alto</sub> = 1.1 R<sub>A</sub> C</div></div></div>
+
+<!-- 17 -->
+<div class="card" onclick="this.classList.toggle('flipped')"><div class="inner">
+<div class="front">Capacitor en pin 5<div class="hint">Clic para voltear</div></div>
+<div class="back">0.01 µF</div></div></div>
+
+<!-- 18 -->
+<div class="card" onclick="this.classList.toggle('flipped')"><div class="inner">
+<div class="front">Corriente máxima de salida<div class="hint">Clic para voltear</div></div>
+<div class="back">200 mA</div></div></div>
+
+<!-- 19 -->
+<div class="card" onclick="this.classList.toggle('flipped')"><div class="inner">
+<div class="front">Disipación máxima<div class="hint">Clic para voltear</div></div>
+<div class="back">600 mW</div></div></div>
+
+<!-- 20 -->
+<div class="card" onclick="this.classList.toggle('flipped')"><div class="inner">
+<div class="front">Encapsulado plástico del 555<div class="hint">Clic para voltear</div></div>
+<div class="back">DIP (doble línea).</div></div></div>
+
+<!-- 21 -->
+<div class="card" onclick="this.classList.toggle('flipped')"><div class="inner">
+<div class="front">Encapsulado metálico<div class="hint">Clic para voltear</div></div>
+<div class="back">TO‑99</div></div></div>
+
+<!-- 22 -->
+<div class="card" onclick="this.classList.toggle('flipped')"><div class="inner">
+<div class="front">CI doble temporizador<div class="hint">Clic para voltear</div></div>
+<div class="back">556</div></div></div>
+
+</div>
+</div>
